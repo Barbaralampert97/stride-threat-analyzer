@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.sqlite3
+*.log
+*.pot
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# MacOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Node/npm (se usar algum front-end moderno)
+node_modules/
